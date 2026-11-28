@@ -10,12 +10,12 @@
 |---|---|
 | Данил Чесноков | `members/member-01.html` |
 | Глеб Галкин | `members/member-02.html` |
-| Участник 3 | `members/member-03.html` |
-| Участник 4 | `members/member-04.html` |
-| Участник 5 | `members/member-05.html` |
-| Участник 6 | `members/member-06.html` |
-| Участник 7 | `members/member-07.html` |
-| Участник 8 | `members/member-08.html` |
+| Александр Квасов | `members/member-03.html` |
+| Даниил Семенов | `members/member-04.html` |
+| Александр Леванов | `members/member-05.html` |
+| Панкевич Георгий | `members/member-06.html` |
+| Лосевской Артём | `members/member-07.html` |
+| Новожилов Максим | `members/member-08.html` |
 | Егор Рудченко | `members/member-09.html` |
 | Дмитрий Макаров | `members/member-10.html` |
 | Иван Теров | `members/member-11.html` |
