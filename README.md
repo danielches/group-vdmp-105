@@ -17,6 +17,8 @@
 | Участник 7 | `members/member-07.html` |
 | Участник 8 | `members/member-08.html` |
 | Егор Рудченко | `members/member-09.html` |
+| Дмитрий Макаров | `members/member-10.html` |
+| Иван Теров | `members/member-11.html` |
 
 Если участников меньше, лишние карточки удаляются из `index.html`. Если больше — копируется последняя карточка и добавляется ещё один `iframe`.
 
